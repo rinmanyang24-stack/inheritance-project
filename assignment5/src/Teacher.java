@@ -5,4 +5,14 @@ public class Teacher extends Person {
         super(name, age);
         this.subject = subject;
     }
+
+    // Overriding method
+    @Override
+    void activity() {
+        System.out.println(name + " is teaching " + subject + ".");
+    }
+
+    void assignHomework() {
+        System.out.println(name + " assigned homework for " + subject + ".");
+    }
 }
